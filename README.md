@@ -61,10 +61,4 @@ Diseñar un sistema web basado en inteligencia artificial que permita detectar s
 > 🟡 **En etapa de diseño y definición de arquitectura**  
 > (Este repositorio se irá actualizando conforme avance el desarrollo del proyecto de grado en la E3T - UIS)
 
----
-
-## 📚 Licencia
-
-Este proyecto se encuentra en desarrollo académico. Su código será liberado bajo una licencia abierta una vez se complete la fase de validación del prototipo.  
-© [Tu nombre] – Escuela de Ingeniería Eléctrica, Electrónica y Telecomunicaciones – UIS
-
+-
